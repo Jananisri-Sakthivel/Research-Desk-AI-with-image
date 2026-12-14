@@ -1,0 +1,6 @@
+streamlit
+groq
+fastembed
+pypdf
+python-docx
+numpy
