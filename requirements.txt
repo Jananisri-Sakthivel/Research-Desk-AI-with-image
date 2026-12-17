@@ -4,3 +4,4 @@ fastembed
 pypdf
 python-docx
 numpy
+tavily-python
